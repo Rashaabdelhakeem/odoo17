@@ -13,6 +13,9 @@
     'depends': ['base', 'mail'],
     'data': [
         'security/ir.model.access.csv',
+         'views/patient_view.xml',
+         'views/appointment_view.xml',
+         'views/menus.xml',
 
 
     ],
